@@ -6,7 +6,7 @@ public class HRDept {
         EmployeeKiet k=new EmployeeKiet();
         k.Emp_name="Pari";
         k.Emp_id=102;
-        //k.salary=200000;
+        k.salary=200000;
         k.organization="KIET GROUPS";
 
         k.employeedetails();

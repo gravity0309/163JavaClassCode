@@ -1,21 +1,15 @@
 package abes;
+import Kiet.*;
 
-public class EmployeeAbes {
-    public String Emp_name;
-    private int salary;
-    protected int Emp_id;
-    String organization;
-
-    void employeedetails(){
-        System.out.println("Details of Kiet Employees are:"+"\n"+Emp_id+" "+Emp_name+" ");
-    }
+public class EmployeeAbes extends EmployeeKiet {
     
     public static void main(String[] args) {
-        EmployeeAbes k=new EmployeeAbes();
-        k.Emp_name="Parul";
-        k.Emp_id=1;
+        //EmployeeAbes k=new EmployeeAbes();
+        EmployeeKiet k=new EmployeeKiet();
+        k.Emp_name="Subhi";
+        k.Emp_id=111;
         k.salary=200000;
-        k.organization="ABES";
+        k.organization="ABC GROUPS";
 
         k.employeedetails();
     }
